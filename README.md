@@ -1,6 +1,6 @@
 # Bitacora de Tecnologias Emergentes
 
-## Holisss
+## Helow
 
 No se que estoy haciendo
 pinga
